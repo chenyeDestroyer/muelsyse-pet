@@ -1,0 +1,10 @@
+schema_version = "1.4"
+[task]
+name = "muelsyse/paired"
+[agent]
+timeout_sec = 7800
+[verifier]
+timeout_sec = 600
+[environment]
+cpus = 2
+memory_mb = 4096

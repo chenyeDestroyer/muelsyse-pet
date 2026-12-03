@@ -1,0 +1,215 @@
+﻿<!doctype html>
+<html lang="zh-CN" data-theme="rhine">
+<head><script src="/rpc-client.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>缪尔赛思 · 会话</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/voice-settings.css">
+  <link rel="stylesheet" href="/study-choices.css">
+  <link rel="stylesheet" href="/learning-route.css">
+  <link rel="stylesheet" href="/context-inspector.css">
+  <script src="/mathjax-config.js" defer></script>
+  <script src="/vendor/marked.umd.js" defer></script>
+  <script src="/vendor/mathjax-tex-svg.js" defer></script>
+  <script src="/pet-assets.js" defer></script>
+  <script src="/voice-settings.js" defer></script>
+  <script src="/companion-settings.js" defer></script>
+  <script src="/learning-route.js" defer></script>
+  <script src="/session-sidebar.js" defer></script>
+  <script src="/trace-view.js" defer></script>
+  <script src="/task-recovery.js" defer></script>
+  <script src="/project-skills.js" defer></script>
+  <script src="/project-mcp.js" defer></script>
+  <script src="/app.js" defer></script>
+  <script src="/context-inspector.js" defer></script>
+  <script src="/app-navigation.js" defer></script>
+</head>
+<body>
+  <div class="app-shell" id="app">
+    <aside class="sidebar" id="sidebar" aria-label="会话导航">
+      <a class="brand" href="/" aria-label="缪尔赛思会话首页">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M4 4h13v13H4zM23 4h13v13H23zM4 23h13v13H4z"/><path d="M23 23h13v13H23z" class="brand-outline"/></svg></span>
+        <span><strong>RHINE LAB</strong><small>COMPANION TERMINAL</small></span>
+        <span class="brand-corner" aria-hidden="true"></span>
+      </a>
+      <div class="companion-card">
+        <div class="avatar character-avatar" id="sidebar-avatar" aria-hidden="true">缪</div>
+        <div><strong id="character-name">缪尔赛思</strong><span><i class="status-dot"></i> <span id="companion-status">连接中</span></span></div>
+        <span class="technical companion-code">M · 01</span>
+      </div>
+      <button class="new-session" id="new-session"><span data-icon="plus"></span><span>新会话</span><kbd>Ctrl K</kbd></button>
+      <div class="session-search"><span data-icon="search"></span><input id="session-search" type="search" placeholder="搜索项目或会话" aria-label="搜索项目或会话"></div>
+      <div class="sidebar-section-label"><span>项目与会话 <span class="technical" id="session-count">00</span></span><button id="new-project" type="button" class="new-project"><span data-icon="plus"></span>新建项目</button></div>
+      <div class="session-tabs" aria-label="会话分类"><button id="show-current" aria-pressed="true">聊天</button><button id="show-archived" aria-pressed="false">已归档</button></div>
+      <nav id="session-list" class="session-list" aria-label="会话列表"><div class="loading-line">正在读取会话…</div></nav>
+      <div class="sidebar-bottom">
+        <button id="manage-skills" type="button" class="settings-button"><span data-icon="workflow"></span>项目技能</button>
+        <button id="manage-mcp" type="button" class="settings-button"><span data-icon="workflow"></span>MCP 服务</button>
+        <a class="settings-button workspace-link" id="shared-library-link" href="/harness.html?tab=shared" target="_blank" rel="noopener"><span data-icon="memory" aria-hidden="true"></span><span>共用资料库<small>跨项目使用的学习资料</small></span><span class="nav-external" aria-hidden="true">↗</span></a>
+        <a class="settings-button workspace-link" href="/harness.html" target="_blank" rel="noopener"><span data-icon="workflow" aria-hidden="true"></span><span>伙伴工作台<small>知识、记忆与运行管理</small></span><span class="nav-external" aria-hidden="true">↗</span></a>
+        <button class="settings-button" id="open-settings"><span data-icon="settings"></span><span>设置</span><span class="technical">PREFERENCES</span></button>
+        <div class="sidebar-footnote"><span class="technical">LOCAL WORKSPACE</span><span class="footnote-line"></span><span class="technical">01</span></div>
+      </div>
+    </aside>
+    <button id="sidebar-scrim" class="sidebar-scrim" aria-label="收起会话导航" hidden></button>
+    <main class="workspace">
+      <header class="workspace-header">
+        <button class="icon-button sidebar-toggle" id="toggle-sidebar" aria-label="展开会话导航"><span data-icon="panel"></span></button>
+        <div class="header-title"><span id="session-project-name" class="header-eyebrow">未分组</span><div class="session-heading"><h1 id="session-title">新会话</h1><button id="rename-current-session" type="button" class="icon-button" title="重命名会话" aria-label="重命名当前会话"><span data-icon="edit"></span></button></div></div>
+        <button class="button secondary" id="open-learning-route" type="button" title="展开当前会话的学习路线" aria-expanded="false" aria-controls="learning-route-panel">学习路线</button>
+        <button class="button secondary" id="open-context-inspector" type="button" aria-expanded="false" aria-controls="context-inspector">模型上下文</button>
+        <div class="header-actions"><span class="connection-state" id="connection-state"><i></i><span>正在连接</span></span><span class="header-divider"></span><button class="icon-button" id="open-memory" title="查看会话话题" aria-label="查看会话话题"><span data-icon="memory"></span></button><button class="icon-button" id="open-side" title="打开侧边解释" aria-label="打开侧边解释" aria-expanded="false" aria-controls="side-panel"><span data-icon="panel"></span></button></div>
+      </header>
+      <section class="execution-panel" id="execution-panel" aria-label="执行记录" hidden>
+        <details id="execution-details">
+          <summary><span class="execution-symbol" data-icon="workflow"></span><span id="execution-title">执行记录</span><span id="execution-current" class="execution-current"></span><span id="execution-count" class="technical execution-count"></span><span class="execution-chevron" data-icon="chevron"></span></summary>
+          <div class="execution-body" id="execution-list"></div>
+        </details>
+      </section>
+      <div class="reading-area">
+        <div id="chat-viewport" class="chat-viewport" tabindex="0" aria-label="聊天消息">
+          <div class="welcome" id="welcome">
+            <div class="welcome-emblem" aria-hidden="true"><svg viewBox="0 0 120 120"><path d="M20 20h30v30H20zM70 20h30v30H70zM20 70h30v30H20zM70 70h30v30H70z"/><path d="M5 5h18M5 5v18M115 5H97M115 5v18M5 115h18M5 115V97M115 115H97M115 115V97" class="emblem-frame"/></svg><span class="technical">RL / BOTANICAL</span></div>
+            <div class="technical welcome-eyebrow">A LITTLE SPACE TO THINK</div>
+            <h2 id="welcome-title">今天，想聊些什么？</h2>
+            <p id="welcome-greeting">一段想法，一个问题，或是今天发生的小事。</p>
+            <div class="welcome-prompts"><button data-prompt="帮我理清今天的学习计划">理清学习计划<span data-icon="arrow"></span></button><button data-prompt="我想学一个新知识，帮我从基础开始讲解">一起学点新东西<span data-icon="arrow"></span></button><button data-prompt="我们随便聊聊吧">随便聊聊<span data-icon="arrow"></span></button></div>
+            <div class="welcome-coordinate technical"><span>CONNECTION ESTABLISHED</span><span>PERSONAL / LOCAL</span></div>
+          </div>
+          <div class="messages" id="messages" aria-live="polite" aria-relevant="additions" role="log"></div>
+        </div>
+        <nav class="question-rail" id="question-rail" aria-label="跳转到提问"></nav>
+        <button id="scroll-latest" class="scroll-latest" hidden><span data-icon="down"></span><span>回到最新</span></button>
+      </div>
+      <footer class="composer-area">
+        <section id="study-choice-bar" class="study-choice-bar" aria-label="学习规划回答选项" hidden>
+          <div class="study-choice-heading"><span>选择一个回答，或在下方自由填写</span><span id="study-choice-round"></span></div>
+          <p id="study-choice-question"></p>
+          <div id="study-choice-options" class="study-choice-options" role="group" aria-labelledby="study-choice-question"></div>
+        </section>
+        <form id="chat-form" class="composer">
+          <div id="task-recovery-dock" class="task-recovery-dock" hidden>
+            <button id="task-recovery-toggle" class="task-recovery-toggle" type="button" aria-label="查看未完成任务" aria-expanded="false" aria-controls="task-recovery"><svg viewBox="0 0 24 12" aria-hidden="true"><path d="M6 9 12 3 18 9"/></svg></button>
+            <section id="task-recovery" class="task-recovery" aria-label="任务恢复与修改" hidden></section>
+          </div>
+          <div id="attachment-drop-hint" class="attachment-drop-hint" role="status" hidden>松开即可添加附件，确认后点击发送</div>
+          <label class="sr-only" for="message-input">发送消息</label>
+          <div id="image-preview" class="composer-image-preview" hidden><div class="composer-image-tile"><img id="image-preview-picture" alt="待发送图片预览"><button type="button" id="remove-image" aria-label="移除图片" title="移除图片">×</button></div><span id="image-preview-name" class="sr-only"></span></div>
+          <div id="text-file-preview" class="text-file-preview" aria-label="待发送文档附件" hidden></div>
+          <textarea id="message-input" rows="1" placeholder="和缪尔赛思说说话…"></textarea>
+          <button class="send-button stop-button" type="button" id="stop-button" aria-label="停止生成" title="停止当前执行，保留已提交操作" hidden><svg viewBox="0 0 18 18" aria-hidden="true"><rect x="5" y="5" width="8" height="8" rx="1" fill="currentColor" stroke="none"/></svg></button>
+          <div id="skill-chips"></div>
+          <div class="composer-toolbar"><span class="composer-tools"><input id="image-input" type="file" accept="image/png,image/jpeg,image/webp,.txt,.md,.py,.json,.csv,.js,.ts,.html,.css,.yaml,.yml,.log,.pdf,.docx,.xlsx,.pptx,.xml,.tex,.sql,.ipynb" multiple hidden><span class="attachment-control"><button type="button" id="attach-image" class="attach-trigger" aria-label="添加附件" aria-haspopup="menu" aria-expanded="false" aria-controls="attachment-menu" title="添加附件"><span data-icon="plus"></span></button><span id="attachment-menu" class="attachment-menu" role="menu" aria-label="添加附件" hidden><span class="attachment-menu-title">添加</span><button type="button" id="attach-file" role="menuitem" class="attachment-menu-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 8.5 6.6 16a3.2 3.2 0 0 0 6.1 1.9l3.6-11a4.7 4.7 0 0 0-8.9-3l-4 12.2a6.2 6.2 0 0 0 11.8 3.8L19 8.4"/></svg><span>文件和文件夹<small>支持图片、文本、PDF与Office；文件夹可在伙伴工作台导入</small></span></button><button type="button" id="attach-skills" role="menuitem" class="attachment-menu-item">选择本轮技能</button><button type="button" id="attach-draft" role="menuitem" class="attachment-menu-item"><span>将输入框全文作为 TXT 附件<small>点击发送后提交附件</small></span></button></span></span><span id="executor-switch" role="group" aria-label="下一条消息的 Agent 架构"><button type="button" data-executor="single" aria-label="单 Agent" aria-pressed="false">单 Agent</button><button type="button" data-executor="multi" aria-label="多 Agent" aria-pressed="true">多 Agent</button></span><span class="composer-hint"><span class="technical">ENTER</span> 发送 · <span class="technical">SHIFT ENTER</span> 换行</span></span><button class="send-button" type="submit" id="send-button" aria-label="发送消息"><span data-icon="up"></span></button></div>
+        </form>
+        <div class="composer-footnote"><span id="composer-status">想法，从这里开始。</span><span class="technical">PRIVATE · ON THIS DEVICE</span></div>
+      </footer>
+    </main>
+    <aside id="learning-route-panel" class="learning-route-panel" aria-label="学习路线" hidden></aside>
+    <aside id="side-panel" class="side-panel" aria-label="侧边解释" hidden>
+      <header class="side-header"><div><span class="technical">CONTEXT / EXPLAIN</span><h2>侧边解释</h2></div><button type="button" id="close-side" class="icon-button" title="收起侧边解释" aria-label="收起侧边解释"><span data-icon="close"></span></button></header>
+      <div id="side-scroll" class="side-scroll">
+        <p id="side-empty" class="side-empty">在左侧回答中选中不熟悉的名词或代码，松开鼠标后选择“在右侧解释”。原回答会留在原位。</p>
+        <section id="side-quotes" class="side-quotes" aria-label="引用的原文"></section>
+        <div id="side-messages" class="side-messages" role="log" aria-live="polite" aria-relevant="additions"></div>
+      </div>
+      <form id="side-form" class="side-composer"><div id="side-selection-label" class="side-selection-label">先从左侧回答中选择一段文字</div><label class="sr-only" for="side-input">侧边追问</label><textarea id="side-input" rows="2" placeholder="针对选中的内容继续提问…"></textarea><div class="side-composer-actions"><span id="side-status">追问会留在右栏</span><button type="submit" id="side-send" class="send-button" aria-label="发送侧边问题"><span data-icon="up"></span></button></div></form>
+    </aside>
+  </div>
+  <div id="selection-menu" class="selection-menu" hidden><button type="button" id="explain-selection"><span data-icon="panel"></span>在右侧解释</button></div>
+
+  <dialog id="archive-dialog" class="memory-dialog"><div class="dialog-header"><div><span class="technical">ARCHIVED · 只读</span><h2 id="archive-title">归档会话</h2></div><button type="button" class="icon-button" data-close="archive-dialog" aria-label="关闭归档历史"><span data-icon="close"></span></button></div><div id="archive-history" class="memory-body"></div><footer class="dialog-footer"><p>历史和附件已保留。恢复后可继续聊天。</p><button class="button secondary" data-close="archive-dialog">关闭</button></footer></dialog>
+  <dialog id="settings-dialog" class="settings-dialog">
+    <form id="settings-form" class="settings-layout">
+      <header class="dialog-header"><div><span class="technical">PREFERENCES</span><h2>设置</h2></div><button type="button" class="icon-button" data-close="settings-dialog" aria-label="关闭设置"><span data-icon="close"></span></button></header>
+      <div class="settings-main"><nav id="settings-tabs" class="settings-tabs" aria-label="设置分类"></nav><div id="settings-content" class="settings-content"></div></div>
+      <footer class="dialog-footer"><p id="settings-save-hint">界面与角色设置保存后即时生效。</p><div><button type="button" class="button secondary" data-close="settings-dialog">取消</button><button class="button primary" id="save-settings" type="submit">保存设置<span data-icon="check"></span></button></div></footer>
+    </form>
+  </dialog>
+  <dialog id="persona-dialog" class="persona-dialog">
+    <div class="dialog-header"><div><span class="technical">CHARACTER PROFILE</span><h2>角色设定</h2></div><button class="icon-button" data-close="persona-dialog" aria-label="关闭角色编辑"><span data-icon="close"></span></button></div>
+    <div class="persona-editor-body"><p class="field-help">描述说话方式、性格与世界观。角色设定只影响表达，不会改变工具权限或操作规则。</p><label class="sr-only" for="persona-editor">完整角色设定</label><textarea id="persona-editor" placeholder="在这里写下角色设定…" spellcheck="false"></textarea><div class="editor-status"><span id="persona-char-count">0 字</span><span>纯文本 · 支持 Markdown</span></div></div>
+    <footer class="dialog-footer"><p>长文本可以在这里完整阅读和编辑。</p><div><button class="button secondary" data-close="persona-dialog">取消</button><button class="button primary" id="apply-persona">应用到设置<span data-icon="check"></span></button></div></footer>
+  </dialog>
+  <dialog id="memory-dialog" class="memory-dialog"><div class="dialog-header"><div><span class="technical">SESSION TOPICS</span><h2>会话话题</h2></div><button class="icon-button" data-close="memory-dialog" aria-label="关闭会话话题"><span data-icon="close"></span></button></div><div class="memory-body"><p class="field-help">这里展示最近用户话题的原文摘录；聊天记录保存完整对话。</p><div id="memory-content" class="markdown"></div></div><footer class="dialog-footer"><p id="memory-meta"></p><button class="button secondary" data-close="memory-dialog">关闭</button></footer></dialog>
+  <dialog id="rename-dialog" class="small-dialog"><form id="rename-form"><div class="dialog-header"><div><span class="technical">CONVERSATION</span><h2>重命名会话</h2></div><button type="button" class="icon-button" data-close="rename-dialog" aria-label="关闭"><span data-icon="close"></span></button></div><div class="small-dialog-body"><label for="rename-input">会话名称</label><input id="rename-input" maxlength="80" required></div><footer class="dialog-footer"><span></span><div><button type="button" class="button secondary" data-close="rename-dialog">取消</button><button class="button primary">保存</button></div></footer></form></dialog>
+  <dialog id="prts-dialog" class="small-dialog prts-dialog">
+    <form id="prts-form">
+      <div class="dialog-header"><div><span class="technical">PRTS ASSET</span><h2>从 PRTS 获取桌宠</h2></div><button type="button" class="icon-button" data-close="prts-dialog" aria-label="关闭 PRTS 下载"><span data-icon="close"></span></button></div>
+      <div class="small-dialog-body">
+        <label for="prts-operator-input">PRTS 角色名</label>
+        <input id="prts-operator-input" maxlength="80" placeholder="输入你想要下载的角色名" autocomplete="off">
+        <p class="field-help">只支持与 PRTS 中完全一致的中文角色名，例如：予愿安洁莉娜。先读取时装、基建和战斗动作，再勾选要下载的内容。</p>
+        <div id="prts-options" class="prts-options" hidden>
+          <div class="setting-field"><label class="setting-label" for="prts-skin-select">选择时装</label><select id="prts-skin-select"></select></div>
+          <div class="setting-field">
+            <div class="prts-selection-heading"><span class="setting-label">选择动作（可多选）</span><button type="button" id="prts-clear-all" class="text-button">清空全部</button></div>
+            <p class="field-help">默认勾选基建动作；战斗动作需手动选择。可同时选择不同模型，每套时装分别保留勾选。</p>
+            <div id="prts-action-list" class="prts-action-list"></div>
+            <p id="prts-selection-count" class="prts-selection-count" role="status" aria-live="polite">已选 0 个动作</p>
+          </div>
+        </div>
+      </div>
+      <footer class="dialog-footer"><span id="prts-dialog-status"></span><div><button type="button" class="button secondary" data-close="prts-dialog">取消</button><button type="button" class="button secondary" id="prts-read-actions">读取可用动作</button><button class="button primary" type="submit" id="prts-download-submit" disabled>开始下载<span data-icon="arrow"></span></button></div></footer>
+    </form>
+  </dialog>
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite"></div>
+  <dialog id="project-dialog" class="small-dialog" aria-labelledby="project-dialog-title" aria-describedby="project-description">
+    <form id="project-form">
+      <div class="dialog-header"><h2 id="project-dialog-title">新建项目</h2><button type="button" class="icon-button" data-close="project-dialog" aria-label="关闭项目对话框"><span data-icon="close"></span></button></div>
+      <div class="small-dialog-body">
+        <p id="project-description" class="project-dialog-description"></p>
+        <div id="project-name-field"><label for="project-name-input">项目名称</label><input id="project-name-input" maxlength="80" required autocomplete="off"></div>
+        <div id="project-location-field">
+          <label for="project-location-input">保存到（父文件夹，可选）</label>
+          <input id="project-location-input" autocomplete="off" placeholder="留空使用默认位置，或粘贴本地绝对路径">
+          <button type="button" id="project-location-choose" class="button secondary">选择文件夹…</button>
+          <p class="project-dialog-description">将在所选目录中创建以项目命名的新文件夹。同名文件夹存在时不会覆盖。</p>
+        </div>
+        <div id="project-actions" class="project-dialog-actions" hidden><button type="button" id="project-rename-action" class="button secondary">重命名项目</button><button type="button" id="project-dissolve-action" class="button secondary">解散项目…</button></div>
+        <p id="project-error" class="project-dialog-error" role="alert"></p>
+      </div>
+      <footer class="dialog-footer"><span></span><div><button type="button" id="project-cancel" class="button secondary" data-close="project-dialog">取消</button><button id="project-save" class="button primary">保存</button></div></footer>
+    </form>
+  </dialog>
+  <dialog id="move-session-dialog" class="small-dialog" aria-labelledby="move-session-title" aria-describedby="move-session-description">
+    <form id="move-session-form">
+      <div class="dialog-header"><h2 id="move-session-title">移动会话</h2><button type="button" class="icon-button" data-close="move-session-dialog" aria-label="关闭移动对话框"><span data-icon="close"></span></button></div>
+      <div class="small-dialog-body"><p id="move-session-description" class="project-dialog-description"></p><label for="move-project-select">目标项目</label><select id="move-project-select"></select><p id="move-session-error" class="project-dialog-error" role="alert"></p></div>
+      <footer class="dialog-footer"><span></span><div><button type="button" class="button secondary" data-close="move-session-dialog">取消</button><button id="move-session-save" class="button primary">移动</button></div></footer>
+    </form>
+  </dialog>
+<dialog id="mcp-dialog" aria-labelledby="mcp-title">
+  <header class="dialog-header"><h2 id="mcp-title">项目 MCP 服务</h2><button type="button" id="mcp-close" class="button secondary">完成</button></header>
+  <div class="mcp-body">
+    <nav id="mcp-saved" aria-label="已保存的服务"></nav>
+    <div class="mcp-actions"><label>配置模板 <select id="mcp-mode"><option value="stdio">本地 stdio</option><option value="http">远程 HTTP</option></select></label>
+      <label class="button secondary">导入 JSON<input id="mcp-file" type="file" accept=".json,application/json"></label></div>
+    <label class="setting-field">连接配置<textarea id="mcp-source" rows="8" spellcheck="false" aria-describedby="mcp-help"></textarea></label>
+    <small id="mcp-help">可粘贴或手写配置。空白时按 Enter 填入模板。测试 stdio 会启动配置中的本地程序。</small>
+    <div class="mcp-actions"><button id="mcp-test" type="button" class="button secondary">测试连接</button>
+      <button id="mcp-remove" type="button" class="button secondary" hidden>移除服务</button></div>
+    <div id="mcp-tools"></div><p id="mcp-notice" role="status" aria-live="polite"></p>
+    <button id="mcp-save" type="button" class="button primary" disabled>保存配置与授权</button>
+  </div>
+</dialog>
+<dialog id="skill-dialog" aria-labelledby="skill-title">
+  <header class="dialog-header"><h2 id="skill-title">项目技能</h2><button type="button" id="skill-close" class="button secondary">完成</button></header>
+  <div class="skill-body">
+    <div id="skill-actions"><button type="button" id="skill-new" class="button secondary">新建</button>
+      <label class="button secondary">导入 SKILL.md<input type="file" id="skill-import" accept=".md,text/markdown"></label></div>
+    <div id="skill-list" aria-label="项目技能列表"></div>
+    <div id="skill-editor" hidden>
+      <label class="setting-field">SKILL.md<textarea id="skill-source" rows="10" spellcheck="false"></textarea></label>
+      <fieldset><legend>适用角色</legend><label><input type="checkbox" name="skill-role" value="research">资料检索</label>
+        <label><input type="checkbox" name="skill-role" value="practice">练习批改</label>
+        <label><input type="checkbox" name="skill-role" value="learning">学习管理</label></fieldset>
+      <details><summary>预览原文</summary><pre id="skill-preview"></pre></details>
+      <button type="button" id="skill-save" class="button primary">保存技能</button>
+    </div>
+    <p id="skill-notice" role="status"></p>
+  </div>
+</dialog>
+</body>
+</html>

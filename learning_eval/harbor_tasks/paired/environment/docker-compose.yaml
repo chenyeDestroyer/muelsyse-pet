@@ -1,0 +1,34 @@
+services:
+  main:
+    networks: [trial, provider]
+    environment:
+      PET_STORAGE_BACKEND: mysql
+      PET_MYSQL_HOST: db
+      PET_MYSQL_TEST_PASSWORD: ${PET_MYSQL_TEST_PASSWORD:?missing trial credential}
+      PAIRED_CASE: ${PAIRED_CASE:?missing case}
+      PAIRED_MODE: ${PAIRED_MODE:?missing mode}
+      PAIRED_MODEL: ${PAIRED_MODEL:?missing model}
+      PAIRED_SOURCE_ID: ${PAIRED_SOURCE_ID:?missing source identity}
+      PAIRED_PROJECT: ${PAIRED_PROJECT:?missing project}
+      PAIRED_BUDGET: ${PAIRED_BUDGET:-}
+      PAIRED_SMOKE: ${PAIRED_SMOKE:-0}
+    depends_on:
+      db:
+        condition: service_healthy
+  db:
+    image: mysql:8.4
+    networks: [trial]
+    environment:
+      MYSQL_DATABASE: muelsyse
+      MYSQL_USER: muelsyse
+      MYSQL_PASSWORD: ${PET_MYSQL_TEST_PASSWORD:?missing trial credential}
+      MYSQL_RANDOM_ROOT_PASSWORD: "yes"
+    healthcheck:
+      test: ["CMD-SHELL", 'MYSQL_PWD="$$MYSQL_PASSWORD" mysql --protocol=TCP -h 127.0.0.1 -u muelsyse -D muelsyse -e "SELECT 1"']
+      interval: 2s
+      retries: 55
+networks:
+  trial:
+    internal: true
+  provider:
+    internal: ${PAIRED_OFFLINE:-false}

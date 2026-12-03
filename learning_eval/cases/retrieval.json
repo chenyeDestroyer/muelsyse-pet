@@ -1,0 +1,22 @@
+[
+  {"query":"self", "expected":"self"},
+  {"query":"实例方法的第一个参数", "expected":"self"},
+  {"query":"为什么不同对象能保留各自的数据", "expected":"self"},
+  {"query":"方法里怎样访问当前对象的属性", "expected":"self"},
+  {"query":"connect emit", "expected":"signals"},
+  {"query":"后台怎样通知窗口显示文字", "expected":"signals"},
+  {"query":"注册接收方法和发送通知有什么区别", "expected":"signals"},
+  {"query":"为什么工作线程不能直接改聊天控件", "expected":"signals"},
+  {"query":"SQLite", "expected":"checkpoint"},
+  {"query":"重启后怎样接着上次对话", "expected":"checkpoint"},
+  {"query":"会话标识和状态快照是什么关系", "expected":"checkpoint"},
+  {"query":"聊天记录怎样保留在磁盘里", "expected":"checkpoint"},
+  {"query":"range", "expected":"loop"},
+  {"query":"怎样逐个处理列表里的每一个元素", "expected":"loop"},
+  {"query":"生成零一二这三个数字", "expected":"loop"},
+  {"query":"同一件事情重复执行怎么办", "expected":"loop"},
+  {"query":"条件边", "expected":"graph"},
+  {"query":"程序怎么决定接下来执行哪个步骤", "expected":"graph"},
+  {"query":"函数返回的字典如何更新流程中的数据", "expected":"graph"},
+  {"query":"路线标签怎样对应到处理函数", "expected":"graph"}
+]

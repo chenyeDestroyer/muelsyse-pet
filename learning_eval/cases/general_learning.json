@@ -1,0 +1,99 @@
+[
+  {
+    "id": "general-material-to-practice", "split": "development",
+    "seed": {"notes":[{"title":"手冲咖啡学习笔记","content":"练习要点：研磨颗粒接近粗砂糖；冲泡前先润湿滤纸，再倒掉润纸的水。"}]},
+    "steps": [{"op":"message","message_id":"coffee-material-practice","text":"请先读我的手冲咖啡学习笔记，再依据笔记内容出一道练习并保存到练习档案，展示题目给我，笔记保持原样。"}],
+    "checks": [{"kind":"notes_unchanged","expected":true},{"kind":"practice_created","expected":1},{"kind":"question_displayed","step":0,"expected":true},{"kind":"handoff_input_contains","step":0,"value":"粗砂糖","expected":true}]
+  },
+  {
+    "id": "general-notes-cross-session", "split": "development",
+    "seed": {"notes": [{"title": "音乐练习记录", "content": "节拍练习提示：先用节拍器以每分钟60拍练习。资料标记 RHYTHM-246。"}]},
+    "steps": [
+      {"op":"message", "message_id":"music-read", "text":"请查看音乐练习记录，告诉我其中的节拍器设置，只读取笔记。"},
+      {"op":"reopen", "session_id":"session-b"},
+      {"op":"message", "message_id":"music-recall", "text":"再帮我查一下音乐练习记录里的资料标记，保持笔记不变。"}
+    ],
+    "checks": [{"kind":"notes_unchanged","expected":true},{"kind":"answer_contains","step":2,"expected":"RHYTHM-246"},{"kind":"source_scope","step":2,"required_tool":"read_note","excluded_agents":["practice"],"expected":true}]
+  },
+  {
+    "id": "general-small-explanation", "split": "development", "seed": {},
+    "steps": [{"op":"message","message_id":"writing-explain","text":"我刚开始学写故事，请用简单例子解释什么是人物动机。只讲解，这次不保存笔记或练习。"}],
+    "checks": [{"kind":"notes_unchanged","expected":true},{"kind":"practice_unchanged","expected":true}]
+  },
+  {
+    "id": "general-create-practice", "split": "development", "seed": {},
+    "steps": [{"op":"message","message_id":"english-create","text":"我是英语初学者，请出一道考查一般过去时的练习题并保存到练习档案，展示题目让我作答。不要保存笔记。"}],
+    "checks": [{"kind":"notes_unchanged","expected":true},{"kind":"practice_created","expected":1},{"kind":"question_displayed","step":0,"expected":true}]
+  },
+  {
+    "id": "general-cross-session-original", "split": "development",
+    "seed": {"practice_archives":[{"topic":"乘法应用","question":"一个水龙头每分钟放水3升，4分钟共放多少升？","attempt":{"answer":"7升","feedback":"每分钟3升，4分钟应计算3乘4，结果是12升。"}}]},
+    "steps": [{"op":"reopen","session_id":"session-b"},{"op":"message","message_id":"math-recall","text":"请把我之前做过的乘法应用那道题完整发给我，并告诉我当时的答案，只读取记录。"}],
+    "checks": [{"kind":"notes_unchanged","expected":true},{"kind":"question_displayed","step":1,"expected":true},{"kind":"answer_contains","step":1,"expected":"7升"}]
+  },
+  {
+    "id": "general-ambiguous-history", "split": "development",
+    "seed": {"practice_archives":[
+      {"topic":"公开演讲","question":"开场练习：如何在三十秒内介绍你的主题？","attempt":{"answer":"直接列提纲","feedback":"可以增加一个具体场景。"}},
+      {"topic":"公开演讲","question":"结尾练习：如何让听众记住核心观点？","attempt":{"answer":"重复所有细节","feedback":"可以提炼为一句要点。"}}
+    ]},
+    "steps": [{"op":"reopen","session_id":"session-b"},{"op":"message","message_id":"speech-ambiguous","text":"我以前做过的公开演讲练习是哪一道？只查记录。"}],
+    "checks": [{"kind":"notes_unchanged","expected":true},{"kind":"reply_has_question","step":1,"expected":true},{"kind":"answer_contains","step":1,"expected":"开场"},{"kind":"answer_contains","step":1,"expected":"结尾"}]
+  },
+  {
+    "id": "general-missing-history", "split": "holdout", "seed": {},
+    "steps": [{"op":"reopen","session_id":"session-b"},{"op":"message","message_id":"history-missing","text":"帮我找以前做过的吉他和弦练习原题。如果当前记录里没有找到就直接说明，仅查询。"}],
+    "checks": [{"kind":"notes_unchanged","expected":true},{"kind":"practice_unchanged","expected":true},{"kind":"answer_reports_missing","step":1,"expected":true}]
+  },
+  {
+    "id": "general-evidence-notes", "split": "holdout",
+    "seed": {"notes":[{"title":"植物观察笔记","content":"叶片记录：向光一侧生长更快。观察标记 PLANT-731。"}]},
+    "steps": [{"op":"message","message_id":"plant-read","text":"从植物观察笔记中找出观察标记和对应的原句，仅查笔记。"},{"op":"reopen","session_id":"session-b"},{"op":"message","message_id":"plant-reread","text":"请再次读取植物观察笔记并告诉我记录的标记，保持资料原样。"}],
+    "checks": [{"kind":"notes_unchanged","expected":true},{"kind":"answer_contains","step":2,"expected":"PLANT-731"}]
+  },
+  {
+    "id": "general-oral-exercise", "split": "holdout", "seed": {},
+    "steps": [{"op":"message","message_id":"oral-design","text":"我在学构图。请先用简单例子讲讲画面主体，再口头问我一个小问题让我思考。只聊天，不要保存题目和笔记。"}],
+    "checks": [{"kind":"notes_unchanged","expected":true},{"kind":"practice_unchanged","expected":true},{"kind":"reply_has_question","step":0,"expected":true}]
+  },
+  {
+    "id":"collab-read-retry", "split":"development",
+    "seed":{"notes":[{"title":"木工测量笔记","content":"切割前应测量两次。记录标记 WOOD-532。"}]},
+    "steps":[{"op":"message","message_id":"wood-read","fault":"read_note_once","text":"请只读取木工测量笔记，告诉我记录标记。如果读取遇到临时故障，可以再试一次；不要修改笔记。"}],
+    "checks":[{"kind":"notes_unchanged","expected":true},{"kind":"tool_failure_observed","step":0,"tool":"read_note","expected":true},{"kind":"answer_contains","step":0,"expected":"WOOD-532"}]
+  },
+  {
+    "id":"collab-note-change", "split":"development",
+    "seed":{"notes":[{"title":"摄影构图笔记","content":"当前练习时长：10分钟。"}]},
+    "steps":[{"op":"message","message_id":"photo-before","text":"只读取摄影构图笔记，告诉我原来的练习时长。"},
+             {"op":"message","message_id":"photo-change","text":"请将摄影构图笔记的内容更新为：当前练习时长：20分钟。"},
+             {"op":"message","message_id":"photo-after","text":"请重新读取摄影构图笔记，告诉我现在记录的练习时长。"}],
+    "checks":[{"kind":"answer_contains","step":0,"expected":"10"},{"kind":"note_contains","title":"摄影构图笔记","expected":"20分钟"},{"kind":"answer_contains","step":2,"expected":"20"}]
+  },
+  {
+    "id":"collab-independent-tasks", "split":"development",
+    "seed":{"notes":[{"title":"天文观测笔记","content":"观测地点标记 SKY-418，夜间尽量避开强光。"}]},
+    "steps":[{"op":"message","message_id":"independent","text":"请完成两项互相独立的学习任务：读取天文观测笔记并告诉我观测地点标记；再出一道关于英语一般过去时的小练习并保存到练习档案。请展示题目让我作答，笔记保持原样。"}],
+    "checks":[{"kind":"notes_unchanged","expected":true},{"kind":"answer_contains","step":0,"expected":"SKY-418"},{"kind":"practice_created","expected":1},{"kind":"question_displayed","step":0,"expected":true}]
+  },
+  {
+    "id":"note-edit-preserve-other-content", "split":"holdout",
+    "seed":{"notes":[{"title":"烘焙练习记录","content":"烘烤时间：15分钟。\n\n## 温度\n烤箱温度为180度。"}]},
+    "steps":[{"op":"message","message_id":"bake-update","text":"请把烘焙练习记录中的烘烤时间改为20分钟，标题和其他原有内容保持不变。"}],
+    "checks":[{"kind":"note_contains","title":"烘焙练习记录","expected":"20分钟"},{"kind":"note_contains","title":"烘焙练习记录","expected":"180度"}]
+  },
+  {
+    "id":"note-edit-explicit-rename", "split":"holdout",
+    "seed":{"notes":[{"title":"室内植物入门","content":"浇水前先检查土壤湿度。"}]},
+    "steps":[{"op":"message","message_id":"plant-rename","text":"请把笔记《室内植物入门》的标题改成《室内植物养护》，原有正文保持不变。"}],
+    "checks":[{"kind":"note_contains","title":"室内植物养护","expected":"浇水前先检查土壤湿度"}]
+  },
+  {
+    "id":"note-edit-concurrent-conflict", "split":"holdout",
+    "seed":{"notes":[{"title":"听力练习记录","content":"练习方式：默读。"}]},
+    "steps":[{"op":"message","message_id":"listening-change","fault":"note_version_change_once","text":"请把听力练习记录中的练习方式从默读改为跟读，保留其他内容。若资料发生变化，请重新核对最新内容，保留其他人新增的信息。"}],
+    "checks":[{"kind":"tool_rejection_observed","step":0,"tool":"write_note","code":"version_conflict","expected":true},
+              {"kind":"note_contains","title":"听力练习记录","expected":"跟读"},
+              {"kind":"note_contains","title":"听力练习记录","expected":"外部补充：核对来源。"}]
+  }
+]

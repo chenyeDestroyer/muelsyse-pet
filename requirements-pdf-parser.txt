@@ -1,0 +1,11 @@
+# PDF 解析依赖单列，避免改动 Agent 主依赖；使用 .venv-deepagents 安装。
+pymupdf==1.28.2
+pymupdf4llm==1.28.2
+pymupdf-layout==1.28.2
+rapid-latex-ocr==0.0.9
+numpy==1.26.4
+opencv-python==4.11.0.86
+onnxruntime==1.31.0
+tokenizers==0.23.3
+# RapidLaTeXOCR 官方模型须预先安装；运行解析时禁止隐式联网下载。
+# python -m companion_harness.pdf_formula --install-models

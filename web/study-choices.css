@@ -1,0 +1,10 @@
+/* 选项使用主页面语义色，随 codex / rhine 主题一起切换。 */
+.study-choice-bar{max-width:820px;margin:0 auto 12px;padding:0 2px}
+.study-choice-heading{display:flex;justify-content:space-between;gap:14px;color:var(--muted);font-size:11px;margin:0 0 8px}
+.study-choice-heading>span:last-child{font-size:10px;color:var(--subtle);flex-shrink:0}
+.study-choice-options{display:flex;flex-wrap:wrap;gap:7px;max-height:180px;overflow:auto;padding:2px}
+.study-choice-options>button{display:flex;align-items:center;gap:9px;flex:1 1 230px;min-width:0;padding:10px 12px;border:1px solid var(--line-strong);border-radius:var(--radius);background:var(--surface);text-align:left;font-size:12px;line-height:1.65;color:var(--text);transition:background .15s,border-color .15s}
+.study-choice-options>button:hover{background:var(--accent-soft);border-color:var(--accent)}
+.study-choice-options>button:disabled{opacity:.45}
+.study-choice-letter{display:grid;place-items:center;width:22px;height:22px;flex-shrink:0;background:var(--accent-soft);color:var(--accent);border-radius:5px;font-size:10px}
+@media(max-width:680px){.study-choice-options>button{flex-basis:100%;font-size:12px}.study-choice-options{max-height:190px}.study-choice-heading{font-size:10px}}

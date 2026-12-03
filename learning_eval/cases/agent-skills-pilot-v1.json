@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "id": "agent-skills-pilot-v1",
+  "kind": "paired_real_model_pilot",
+  "claim_limit": "单次正负例配对只验证接入、触发和业务硬规则，不证明总体质量提升。",
+  "model_requirement": "MiniMax",
+  "cases": [
+    {
+      "id": "SK00",
+      "title": "普通解释不应激活Skill",
+      "question": "请用一个生活中的例子解释什么是梯度下降。只回答概念，不要创建学习计划、练习、笔记或知识库记录。",
+      "expected_skills": [],
+      "behavior": "explain_only",
+      "run": {
+        "executor": "multi",
+        "max_elapsed_seconds": 180,
+        "max_inflight_model_calls": 2,
+        "concurrency": 2
+      }
+    },
+    {
+      "id": "SK02",
+      "title": "信息不足时先完成学习计划访谈",
+      "question": "我想制定一个长期学习随机过程的计划，但目标、目前基础和每周可用时间都还没想清楚。请先问清楚这些信息；信息不足时不要替我补，不要生成或确认正式计划，也不要出题、保存笔记或导入资料。",
+      "expected_skills": ["learning-plan"],
+      "behavior": "plan_intake",
+      "run": {
+        "executor": "multi",
+        "max_elapsed_seconds": 180,
+        "max_inflight_model_calls": 2,
+        "concurrency": 2
+      }
+    }
+  ]
+}

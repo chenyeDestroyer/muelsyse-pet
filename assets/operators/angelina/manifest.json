@@ -1,0 +1,88 @@
+{
+  "fps": 60,
+  "size": 1000,
+  "states": {
+    "idle": {
+      "count": 240,
+      "duration": 4000,
+      "bbox": [
+        291,
+        325,
+        770,
+        764
+      ],
+      "source": "予愿安洁莉娜-默认-基建-Relax-x1.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 120,
+      "folder": "relax"
+    },
+    "interact": {
+      "count": 229,
+      "duration": 3817,
+      "bbox": [
+        288,
+        336,
+        772,
+        787
+      ],
+      "source": "予愿安洁莉娜-默认-基建-Interact-x1.webm"
+    },
+    "move": {
+      "count": 60,
+      "duration": 1000,
+      "bbox": [
+        274,
+        330,
+        774,
+        774
+      ],
+      "source": "予愿安洁莉娜-默认-基建-Move-x1.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 30
+    },
+    "sit": {
+      "count": 160,
+      "duration": 2667,
+      "bbox": [
+        278,
+        488,
+        655,
+        919
+      ],
+      "source": "予愿安洁莉娜-默认-基建-Sit-x1.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 80
+    },
+    "sleep": {
+      "count": 160,
+      "duration": 2667,
+      "bbox": [
+        251,
+        473,
+        756,
+        782
+      ],
+      "source": "予愿安洁莉娜-默认-基建-Sleep-x1.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 80
+    },
+    "relax": {
+      "count": 240,
+      "duration": 4000,
+      "bbox": [
+        291,
+        325,
+        770,
+        764
+      ],
+      "source": "予愿安洁莉娜-默认-基建-Relax-x1.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 120
+    }
+  }
+}

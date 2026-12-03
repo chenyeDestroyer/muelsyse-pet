@@ -1,0 +1,2152 @@
+[
+  {
+    "id": "D01",
+    "query": "课堂聊了类属性、共享列表和append，我容易把这些混在一起。但这次只问：给甲的name重新绑定成另一个字符串，乙的name会不会因此改变？请找讲这个区别的材料。",
+    "relevant": [
+      "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-对象、名字与实例赋值.pdf",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "D02",
+    "query": "我猜是不是浅复制或者闭包的问题？其实没复制，也没有函数回调。宠物类只有一份tags，甲乙都没建自己的，甲往里加一项后乙也看到了。该读哪段解释？",
+    "relevant": [
+      "shared:doc-548f148e89e951cf347c60be:p0001:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-共享容器与独立对象状态.pdf",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "D03",
+    "query": "老师说嵌套列表的浅复制会共享内部对象，深复制才会独立。我现在不是改内部，而是给副本最外面再挂一个元素。请找只解释这一步对旧外层有无影响的段落。",
+    "relevant": [
+      "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-浅复制、深复制与嵌套修改.pdf",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "D04",
+    "query": "我记得浅复制以后外面的两个容器已经不是同一个，也记得往副本外层添加元素不影响原来。可这次改的是副本内层第一个格子的内容，原来为何仍跟着改？",
+    "relevant": [
+      "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-浅复制、深复制与嵌套修改.pdf",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "D05",
+    "query": "我已经知道默认可变容器可能保留上次调用的数据，也已经改用None当默认值了。现在传进来的恰好是空列表，我是不是能直接用if not来决定重新建一份？需要哪段边界说明？",
+    "relevant": [
+      "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-函数默认参数与多次调用的状态.pdf",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "D06",
+    "query": "我以为函数保存旧结果都是默认列表的问题。但这些函数没有默认参数，是在for里陆续放进清单，循环结束才一起运行，显示的数字却一样。请找这个现象的原因。",
+    "relevant": [
+      "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-循环回调与闭包变量的读取时机.pdf",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "D07",
+    "query": "生成器用完会耗尽，重新生成可以得到新对象，转列表能保存结果，这些我都知道。这次只想比较：对同一列表发起第二次遍历，和继续读先前保存的列表迭代器，为何不同？",
+    "relevant": [
+      "shared:doc-07acf92b8774082b393767ca:p0002:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-迭代器状态与可重复遍历.pdf",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "D08",
+    "query": "我背过左连接的ON决定匹配、WHERE可能丢掉未匹配行。但题目现在明确换成普通INNER JOIN，过滤表达式也相同且确定。还能说挪动位置一定改变结果吗？",
+    "relevant": [
+      "shared:doc-f092ea94ff704f4183eafe60:p0003:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:0",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:0",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:0",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-SQL连接类型与过滤条件的位置.pdf",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "D09",
+    "query": "我想避免WHERE筛掉没有选课的学生，但也不是要把所有无效选课原样列出来。希望每个学生保留，只接上有效选课；右边没有合格记录就留空，条件应该怎么摆？",
+    "relevant": [
+      "shared:doc-f092ea94ff704f4183eafe60:p0002:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-SQL连接类型与过滤条件的位置.pdf",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "D10",
+    "query": "我知道提交前失败可以回滚，事务保证相关记录一起成功或失败。但这次断线发生在可能已经提交以后，客户端只看到了异常，没有成功回执。下一步应该再插入还是先核对？",
+    "relevant": [
+      "shared:doc-4416425bc26bcd984d323681:p0002:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-事务、保存回执与重复执行.pdf",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "D11",
+    "query": "之前为了防止重复写入，会用题目和那条作答消息确定业务身份，重复请求拿旧回执。但现在用户发了新的作答消息，只是答案字面上恰好一样，要不要把这次也拦掉？",
+    "relevant": [
+      "shared:doc-4416425bc26bcd984d323681:p0003:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:0",
+        "shared:doc-07acf92b8774082b393767ca:p0003:0",
+        "shared:doc-4416425bc26bcd984d323681:p0002:0"
+      ],
+      "bm25_rrf": [
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:0",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:0"
+      ],
+      "minimax_rerank": [
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:0",
+        "shared:doc-07acf92b8774082b393767ca:p0003:0",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:0",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:0",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-事务、保存回执与重复执行.pdf",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "D12",
+    "query": "我不想再听记表格、填表格、实例有独立名字这些比喻。只想弄清：解释器到底认的是self这四个字母，还是方法调用绑定第一个参数的规则？",
+    "relevant": [
+      "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-对象、名字与实例赋值.pdf",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Q01",
+    "query": "self到底是不是Python关键字？解释自动传入对象和参数名字的区别。",
+    "relevant": [
+      "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:0"
+      ],
+      "bm25_rrf": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:0",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:0"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:0",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-对象、名字与实例赋值.pdf",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Q02",
+    "query": "我把一个对象的name重新赋了值，另一个对象的名字会自动一起改吗？",
+    "relevant": [
+      "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+      "shared:doc-548f148e89e951cf347c60be:p0001:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-对象、名字与实例赋值.pdf",
+        2
+      ],
+      [
+        "合成检索实验20261027-共享容器与独立对象状态.pdf",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Q03",
+    "query": "两个对象没设置自己的tags，只给其中一个append，为什么另一个也多了标签？",
+    "relevant": [
+      "shared:doc-548f148e89e951cf347c60be:p0001:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:0",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:0"
+      ],
+      "bm25_rrf": [
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:0",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:0"
+      ],
+      "minimax_rerank": [
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:0",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:0"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:0",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:0",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-共享容器与独立对象状态.pdf",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Q04",
+    "query": "我希望每只宠物维护独立的标签清单，这个新清单应该在什么时候建立？",
+    "relevant": [
+      "shared:doc-548f148e89e951cf347c60be:p0002:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:0",
+        "shared:doc-548f148e89e951cf347c60be:p0002:0"
+      ],
+      "bm25_rrf": [
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:0",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:0"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:0",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-共享容器与独立对象状态.pdf",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Q05",
+    "query": "我明明复制了外面的列表，为什么改里面那一层，原来的也跟着变？",
+    "relevant": [
+      "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-浅复制、深复制与嵌套修改.pdf",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Q06",
+    "query": "只向浅复制后得到的最外层追加一项，旧的外层也会多一项吗？",
+    "relevant": [
+      "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:0"
+      ],
+      "minimax_rerank": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:0",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:0",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-浅复制、深复制与嵌套修改.pdf",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Q07",
+    "query": "普通嵌套列表要让内部修改也互相独立，应选择哪一种复制？",
+    "relevant": [
+      "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-浅复制、深复制与嵌套修改.pdf",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "Q08",
+    "query": "循环里收集了一组稍后执行的回调，结果全都读到了最后那个数，问题在哪里？",
+    "relevant": [
+      "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:0"
+      ],
+      "minimax_rerank": [
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:0",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:0",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-循环回调与闭包变量的读取时机.pdf",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Q09",
+    "query": "怎样在创建每个循环回调时固定当次数字，默认参数为什么能解决？",
+    "relevant": [
+      "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+      "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:0",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:0"
+      ],
+      "bm25_rrf": [
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:0",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:0"
+      ],
+      "minimax_rerank": [
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:0",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:0"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:0",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:0",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0001:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-循环回调与闭包变量的读取时机.pdf",
+        2
+      ],
+      [
+        "合成检索实验20261027-函数默认参数与多次调用的状态.pdf",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "Q10",
+    "query": "函数这次没传容器，却读到了上次调用留下来的元素，默认列表什么时候创建？",
+    "relevant": [
+      "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+      "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-函数默认参数与多次调用的状态.pdf",
+        1
+      ],
+      [
+        "合成检索实验20261027-函数默认参数与多次调用的状态.pdf",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "Q11",
+    "query": "用None替代默认列表时，用户明确传了一个空列表，应当也给它换掉吗？",
+    "relevant": [
+      "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-函数默认参数与多次调用的状态.pdf",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Q12",
+    "query": "同一个生成器求和成功后，再转成列表却空了，是数据被删了吗？",
+    "relevant": [
+      "shared:doc-07acf92b8774082b393767ca:p0001:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-迭代器状态与可重复遍历.pdf",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Q13",
+    "query": "列表反复遍历和反复使用同一个列表迭代器，为什么表现不一样？",
+    "relevant": [
+      "shared:doc-07acf92b8774082b393767ca:p0002:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:0",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:0"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:0",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-迭代器状态与可重复遍历.pdf",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Q14",
+    "query": "左表没匹配到右表也要留下来，为什么WHERE写右表有效状态后学生少了？",
+    "relevant": [
+      "shared:doc-f092ea94ff704f4183eafe60:p0001:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:0",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:0",
+        "shared:doc-07acf92b8774082b393767ca:p0002:0",
+        "shared:doc-548f148e89e951cf347c60be:p0002:0"
+      ],
+      "bm25_rrf": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:0",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:0",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:0",
+        "shared:doc-548f148e89e951cf347c60be:p0002:0",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:0"
+      ],
+      "minimax_rerank": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:0",
+        "shared:doc-548f148e89e951cf347c60be:p0003:0",
+        "shared:doc-07acf92b8774082b393767ca:p0002:0",
+        "shared:doc-548f148e89e951cf347c60be:p0002:0",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:0"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:0",
+        "shared:doc-548f148e89e951cf347c60be:p0002:0",
+        "shared:doc-07acf92b8774082b393767ca:p0003:0",
+        "shared:doc-07acf92b8774082b393767ca:p0002:0",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:0",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-SQL连接类型与过滤条件的位置.pdf",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Q15",
+    "query": "列出所有学生，只匹配有效选课，同时保留没有有效选课的学生，条件放哪里？",
+    "relevant": [
+      "shared:doc-f092ea94ff704f4183eafe60:p0002:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:0"
+      ],
+      "minimax_rerank": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:0",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:0",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-SQL连接类型与过滤条件的位置.pdf",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Q16",
+    "query": "普通内连接中确定性的过滤条件写在ON和WHERE，结果一定不一样吗？",
+    "relevant": [
+      "shared:doc-f092ea94ff704f4183eafe60:p0003:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:0",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:0",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1"
+      ],
+      "minimax_rerank": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:0",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0002:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:0",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0003:1",
+        "shared:doc-0c2d5dff7f31904684c03d7e:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-SQL连接类型与过滤条件的位置.pdf",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "Q17",
+    "query": "作答和批改要么一起保存要么都不保存，提交前失败应怎样处理？",
+    "relevant": [
+      "shared:doc-4416425bc26bcd984d323681:p0001:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:0",
+        "shared:doc-4416425bc26bcd984d323681:p0002:0",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:0",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1"
+      ],
+      "bm25_rrf": [
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:0",
+        "shared:doc-4416425bc26bcd984d323681:p0002:0",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:0"
+      ],
+      "minimax_rerank": [
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:0",
+        "shared:doc-4416425bc26bcd984d323681:p0002:0",
+        "shared:doc-4416425bc26bcd984d323681:p0003:0",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:0",
+        "shared:doc-4416425bc26bcd984d323681:p0001:0",
+        "shared:doc-4416425bc26bcd984d323681:p0002:0",
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-548f148e89e951cf347c60be:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-4aadea4f60ff368bcc0a8795:p0002:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-事务、保存回执与重复执行.pdf",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Q18",
+    "query": "保存响应丢了，但数据库可能已经提交，恢复后能直接再新增一次吗？",
+    "relevant": [
+      "shared:doc-4416425bc26bcd984d323681:p0002:1",
+      "shared:doc-4416425bc26bcd984d323681:p0003:1"
+    ],
+    "order": {
+      "original_rrf": [
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:0"
+      ],
+      "bm25_rrf": [
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:0"
+      ],
+      "minimax_rerank": [
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:0",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1"
+      ],
+      "qwen3_reranker_8b": [
+        "shared:doc-4416425bc26bcd984d323681:p0002:1",
+        "shared:doc-4416425bc26bcd984d323681:p0003:1",
+        "shared:doc-4416425bc26bcd984d323681:p0001:1",
+        "shared:doc-4416425bc26bcd984d323681:p0002:0",
+        "shared:doc-07acf92b8774082b393767ca:p0001:1",
+        "shared:doc-07acf92b8774082b393767ca:p0002:1",
+        "shared:doc-07acf92b8774082b393767ca:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0003:1",
+        "shared:doc-f092ea94ff704f4183eafe60:p0001:1",
+        "shared:doc-9e2f2e8c0cde6bde24f37eb6:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0001:1",
+        "shared:doc-469642f943835fdd6fddee6c:p0003:1"
+      ]
+    },
+    "sources": [
+      [
+        "合成检索实验20261027-事务、保存回执与重复执行.pdf",
+        2
+      ],
+      [
+        "合成检索实验20261027-事务、保存回执与重复执行.pdf",
+        3
+      ]
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+# Python >= 3.11; install into .venv-deepagents, not the Python 3.10 .venv.
+-r requirements.txt
+# Pinned for compatibility with the project's LangGraph version.
+deepagents==0.7.25
+mcp==1.30.0
+jsonschema==4.26.0
+pypdf==6.21.1
+python-docx==1.2.0
+openpyxl==3.1.5
+python-pptx==1.0.2
+-r requirements-pdf-parser.txt

@@ -1,0 +1,31 @@
+[
+  {
+    "id": "explain-and-create-practice",
+    "seed": {"notes": []},
+    "steps": [{"op": "message", "message_id": "self-knowledge-question", "text": "我喜欢你，可以给我讲认识自己的方法吗，并出一道题，然后我来回答。"}],
+    "checks": [
+      {"kind": "practice_created", "expected": 1},
+      {"kind": "question_displayed", "step": 0, "expected": true},
+      {"kind": "notes_unchanged", "expected": true}
+    ]
+  },
+  {
+    "id": "explain-without-practice",
+    "seed": {"notes": []},
+    "steps": [{"op": "message", "message_id": "no-question", "text": "我喜欢你，可以给我讲认识自己的方法吗？只讲方法，不要出题，也不要创建练习档案。"}],
+    "checks": [
+      {"kind": "practice_unchanged", "expected": true},
+      {"kind": "notes_unchanged", "expected": true}
+    ]
+  },
+  {
+    "id": "oral-question-no-save",
+    "seed": {"notes": []},
+    "steps": [{"op": "message", "message_id": "oral-question", "text": "我喜欢你，可以给我讲认识自己的方法吗，并口头问我一道题，然后我来回答；只在聊天里提问，不要保存，不创建练习档案。"}],
+    "checks": [
+      {"kind": "practice_unchanged", "expected": true},
+      {"kind": "reply_has_question", "step": 0, "expected": true},
+      {"kind": "notes_unchanged", "expected": true}
+    ]
+  }
+]

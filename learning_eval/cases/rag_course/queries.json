@@ -1,0 +1,10 @@
+[
+  {"id":"password","query":"夜间预约口令是什么？","evidence":["青枫七号"]},
+  {"id":"duration","query":"每次预约最长使用时长是多少？","evidence":["四十七分钟"]},
+  {"id":"identifier","query":"ZX-314存放在哪里？","evidence":["东柜第三层"]},
+  {"id":"paraphrase","query":"一天里一次能够占用这个房间多长时间？","evidence":["四十七分钟"]},
+  {"id":"two_facts","query":"取消预约提前多久？实验日志保存多久？","evidence":["十二分钟","十九天"]},
+  {"id":"learning_state","query":"什么时候才可以登记为完成入门训练？","evidence":["完成复述","指导员确认"]},
+  {"id":"missing_person","query":"管理员叫什么名字？","evidence":[],"answerable":false},
+  {"id":"missing_fee","query":"每小时收费多少元？","evidence":[],"answerable":false}
+]

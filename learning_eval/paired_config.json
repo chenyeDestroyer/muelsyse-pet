@@ -1,0 +1,7 @@
+{
+  "protocol": "harbor-paired-v1",
+  "langsmith_project": "muelsyse-harbor-paired",
+  "max_output_tokens_per_call": 4096,
+  "max_elapsed_seconds_per_arm": 3600,
+  "calibration_multiplier": "1.5"
+}

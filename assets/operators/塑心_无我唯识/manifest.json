@@ -1,0 +1,105 @@
+{
+  "fps": 60,
+  "size": 1000,
+  "states": {
+    "interact": {
+      "count": 144,
+      "duration": 2400,
+      "bbox": [
+        264,
+        350,
+        637,
+        788
+      ],
+      "source": "interact.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 72
+    },
+    "move": {
+      "count": 60,
+      "duration": 1000,
+      "bbox": [
+        268,
+        351,
+        641,
+        783
+      ],
+      "source": "move.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 30
+    },
+    "relax": {
+      "count": 160,
+      "duration": 2667,
+      "bbox": [
+        267,
+        351,
+        640,
+        785
+      ],
+      "source": "relax.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 80
+    },
+    "sit": {
+      "count": 200,
+      "duration": 3333,
+      "bbox": [
+        270,
+        479,
+        638,
+        916
+      ],
+      "source": "sit.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 100
+    },
+    "sleep": {
+      "count": 100,
+      "duration": 1667,
+      "bbox": [
+        255,
+        438,
+        632,
+        785
+      ],
+      "source": "sleep.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 50
+    },
+    "special": {
+      "count": 1326,
+      "duration": 22100,
+      "bbox": [
+        63,
+        130,
+        846,
+        842
+      ],
+      "source": "special.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 663
+    },
+    "idle": {
+      "count": 160,
+      "duration": 2667,
+      "bbox": [
+        267,
+        351,
+        640,
+        785
+      ],
+      "source": "relax.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 80,
+      "folder": "relax"
+    }
+  }
+}

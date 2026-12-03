@@ -1,0 +1,113 @@
+{
+  "fps": 60,
+  "size": 1000,
+  "states": {
+    "interact": {
+      "count": 97,
+      "duration": 1617,
+      "bbox": [
+        277,
+        352,
+        638,
+        785
+      ],
+      "source": "interact.webm"
+    },
+    "move": {
+      "count": 80,
+      "duration": 1333,
+      "bbox": [
+        335,
+        352,
+        620,
+        784
+      ],
+      "source": "move.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 40
+    },
+    "relax": {
+      "count": 240,
+      "duration": 4000,
+      "bbox": [
+        336,
+        354,
+        620,
+        784
+      ],
+      "source": "relax.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 120
+    },
+    "sit": {
+      "count": 300,
+      "duration": 5000,
+      "bbox": [
+        363,
+        492,
+        628,
+        900
+      ],
+      "source": "sit.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 150
+    },
+    "sleep": {
+      "count": 160,
+      "duration": 2667,
+      "bbox": [
+        241,
+        638,
+        736,
+        830
+      ],
+      "source": "sleep.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 80
+    },
+    "special": {
+      "count": 952,
+      "duration": 15867,
+      "bbox": [
+        220,
+        16,
+        958,
+        804
+      ],
+      "source": "special.webm"
+    },
+    "idle": {
+      "count": 240,
+      "duration": 4000,
+      "bbox": [
+        336,
+        354,
+        620,
+        784
+      ],
+      "source": "relax.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 120,
+      "folder": "relax"
+    },
+    "battle_front_start": {
+      "count": 60,
+      "duration": 1000,
+      "bbox": [
+        293,
+        216,
+        633,
+        808
+      ],
+      "source": "battle_front_start.webm",
+      "timeline_source": "prts-timeline",
+      "native_fps": 30,
+      "native_count": 30
+    }
+  }
+}

@@ -1,0 +1,62 @@
+# Local secrets: keep only the documented template.
+.env
+.env.*
+!.env.example
+.envrc
+.secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Python environments, bytecode, caches and build output.
+.venv/
+.venv-deepagents/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# User conversations, business data, experiment runs and generated reports.
+/data/
+/lab-data/
+/lab-learning/
+/learning_eval/reports/
+/tools/db-browser/bin/
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.log
+.pet_notes_index.sqlite*
+
+# Downloaded media stay local; small manifests and SOURCE.md remain versioned.
+/assets/operators/**/frames/
+/assets/operators/**/webm/
+/assets/voices/**/*.wav
+/assets/voices/**/*.mp3
+/assets/voices/**/*.ogg
+/assets/voices/**/*.flac
+/assets/voices/**/*.webm
+/assets/voices/**/*.mp4
+
+# Local editor/OS files and temporary output.
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+*.swp
+*.lnk
+/release-audit.json
